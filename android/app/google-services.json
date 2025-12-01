@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "86165054692",
+    "project_id": "ecanteen-2098-azka",
+    "storage_bucket": "ecanteen-2098-azka.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:86165054692:android:8929485e195b155580b8f1",
+        "android_client_info": {
+          "package_name": "com.example.e_canteen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm_yYJvOu_-jqSRvFgdT7akMhnX08dg24"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
